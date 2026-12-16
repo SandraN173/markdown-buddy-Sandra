@@ -49,9 +49,13 @@ Electronics recorded the highest total sales in the fictional dataset.
 
 ## Project Files
 
-- `README.md`: Project documentation.
+- `README.md`: Final project documentation.
 - `README_Outline.md`: Initial documentation outline.
-- `retail_sales.R`: R script for the sales analysis.
+- `retail_sales.R`: R script for sales analysis.
+- `retail_sales.Rmd`: R Markdown report.
+- `retail_sales.html`: Rendered HTML report.
+- `Reflection.md`: Assignment reflection.
+- `AI_Prompts_Appendix.md`: Summary of AI interactions and verification.
 
 ## AI Assistance Declaration
 
